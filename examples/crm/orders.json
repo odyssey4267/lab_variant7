@@ -1,0 +1,14 @@
+{
+  "orders": [
+    {"id": 101, "client": {"name": "Иван", "last_name": "Петров", "phone": "+7 (900) 123-45-67", "email": "petrov@example.com"},
+     "file": "examples/expert/s1.txt"},
+    {"id": 102, "client": {"name": "Анна", "last_name": "Смирнова", "phone": "8-912-555-01-02"},
+     "file": "examples/expert/s3.txt"},
+    {"id": 103, "client": {"name": "Иван", "last_name": "Петров", "phone": "89001234567"},
+     "file": "examples/expert/s5.txt"},
+    {"id": 104, "client": {"name": "Олег", "last_name": "Громов", "phone": "+7 920 777-88-99"},
+     "matrix": [[0, 0, 0], [0, 0, 0]]},
+    {"id": 105, "client": {"name": "Мария", "last_name": "Орлова", "phone": "12345"},
+     "file": "examples/expert/s4.txt"}
+  ]
+}

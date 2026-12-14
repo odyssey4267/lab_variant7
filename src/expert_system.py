@@ -11,17 +11,17 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from matrix_lab.expert import extract_facts, format_explanation, run  # noqa: E402
-from matrix_lab.expert.facts import DERIVED_INFO, FACT_INFO  # noqa: E402
-from matrix_lab.expert.integration import (  # noqa: E402
+from lab_variant7.expert import extract_facts, format_explanation, run  # noqa: E402
+from lab_variant7.expert.facts import DERIVED_INFO, FACT_INFO  # noqa: E402
+from lab_variant7.expert.integration import (  # noqa: E402
     eps_from_settings, list_db_matrices, matrix_from_db, open_db,
 )
-from matrix_lab.expert.knowledge import (  # noqa: E402
+from lab_variant7.expert.knowledge import (  # noqa: E402
     RuleError, add_rule, build_rule, next_id, parse_value, save_rules,
 )
-from matrix_lab.expert.rules import get_rules  # noqa: E402
-from matrix_lab.io_utils import format_matrix, read_matrix_console, read_matrix_file  # noqa: E402
-from matrix_lab.logic import EPS  # noqa: E402
+from lab_variant7.expert.rules import get_rules  # noqa: E402
+from lab_variant7.io_utils import format_matrix, read_matrix_console, read_matrix_file  # noqa: E402
+from lab_variant7.logic import EPS  # noqa: E402
 
 MENU = """
 === Экспертная система: обработка матриц ===

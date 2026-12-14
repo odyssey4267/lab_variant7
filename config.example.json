@@ -1,0 +1,10 @@
+{
+  "crm_webhook_url": "http://127.0.0.1:8080/rest/1/test/",
+  "timeout": 10,
+  "retries": 2,
+  "retry_delay": 0.5,
+  "price_per_cell": 2.0,
+  "min_price": 100.0,
+  "currency": "RUB",
+  "log_file": "crm_sync.log"
+}

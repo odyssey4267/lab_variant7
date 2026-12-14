@@ -28,3 +28,8 @@ coverage.json
 # Базы данных
 *.db
 *.sqlite3
+
+# ЛР №7: секреты и журнал обмена с CRM
+config.json
+.env
+crm_sync.log
