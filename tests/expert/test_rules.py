@@ -2,8 +2,8 @@
 
 import pytest
 
-from matrix_lab.expert import DEFAULT_RULES, extract_facts, run
-from matrix_lab.expert.knowledge import validate_rules
+from lab_variant7.expert import DEFAULT_RULES, extract_facts, run
+from lab_variant7.expert.knowledge import validate_rules
 
 
 def applied(data):

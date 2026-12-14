@@ -2,7 +2,7 @@
 
 import pytest
 
-from matrix_lab.expert.facts import DERIVED_INFO, FACT_INFO, extract_facts
+from lab_variant7.expert.facts import DERIVED_INFO, FACT_INFO, extract_facts
 
 
 def test_facts_of_sample_matrix():

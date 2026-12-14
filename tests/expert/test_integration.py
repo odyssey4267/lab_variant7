@@ -2,8 +2,8 @@
 
 import pytest
 
-from matrix_lab.expert import DEFAULT_RULES
-from matrix_lab.expert.integration import (
+from lab_variant7.expert import DEFAULT_RULES
+from lab_variant7.expert.integration import (
     analyze, analyze_stored, eps_from_settings, list_db_matrices, matrix_from_db,
 )
 

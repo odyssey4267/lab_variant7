@@ -3,8 +3,8 @@
 import pytest
 
 import expert_system
-from matrix_lab.expert import DEFAULT_RULES, knowledge
-from matrix_lab.expert.knowledge import load_rules, save_rules
+from lab_variant7.expert import DEFAULT_RULES, knowledge
+from lab_variant7.expert.knowledge import load_rules, save_rules
 from tests.expert.test_integration import FakeRepo, Record
 
 

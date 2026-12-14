@@ -5,13 +5,13 @@ from pathlib import Path
 
 import pytest
 
-from matrix_lab.expert import DEFAULT_RULES, extract_facts, run
-from matrix_lab.expert import knowledge
-from matrix_lab.expert.knowledge import (
+from lab_variant7.expert import DEFAULT_RULES, extract_facts, run
+from lab_variant7.expert import knowledge
+from lab_variant7.expert.knowledge import (
     RuleError, add_rule, build_rule, load_rules, next_id, parse_value, save_rules,
     validate_condition, validate_rule,
 )
-from matrix_lab.expert.rules import get_rules
+from lab_variant7.expert.rules import get_rules
 
 
 def good_rule(rule_id="R99"):

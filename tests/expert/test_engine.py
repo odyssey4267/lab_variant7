@@ -2,7 +2,7 @@
 
 import pytest
 
-from matrix_lab.expert.engine import (
+from lab_variant7.expert.engine import (
     evaluate, format_explanation, referenced_facts, render, result_to_dict, run,
 )
 

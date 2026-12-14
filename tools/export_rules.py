@@ -9,8 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from matrix_lab.expert.knowledge import RULES_PATH, save_rules  # noqa: E402
-from matrix_lab.expert.rules import DEFAULT_RULES  # noqa: E402
+from lab_variant7.expert.knowledge import RULES_PATH, save_rules  # noqa: E402
+from lab_variant7.expert.rules import DEFAULT_RULES  # noqa: E402
 
 
 def main() -> None:
